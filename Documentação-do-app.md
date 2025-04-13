@@ -1,4 +1,7 @@
 ## Implementação do Json no Flutter 
+
+### A seguir, uma breve explicação do funcionamento do código:
+
 ### 1° Passo: 
 ![1passoJson](https://github.com/user-attachments/assets/8b2a4405-dcd2-4540-b623-d82c72f0c846)
 
